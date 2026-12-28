@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://key114-case.github.io/sitemap.xml
